@@ -1,0 +1,45 @@
+body {
+    background-color: aqua;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+    color: black;
+    font-weight: bold;
+}
+
+.table {
+    background-color: gold;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+footer {
+    background-color: salmon;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.btn-primary {
+    background-color: blue;
+}
+
+.btn-warning {
+    background-color: yellow;
+    border: none;
+}
+
+.btn-danger {
+    background-color: red;
+}
+
+.container {
+    max-width: 800px;
+}
+
+form {
+    background: skyblue;
+    padding: 20px;
+    border-radius: 5px;
+}
